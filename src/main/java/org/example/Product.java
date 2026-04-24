@@ -47,9 +47,14 @@ public class Product {
     public void setDepartment(String department) {
         this.department = department;
     }
-
+    //Overriding
     @Override
     public String toString() {
-        return "sku|productName|price|department";
+        return "Product{" +
+                "sku='" + sku + '\'' +
+                ", productName='" + productName + '\'' +
+                ", price=" + price +
+                ", department='" + department + '\'' +
+                '}';
     }
 }
